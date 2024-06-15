@@ -1,0 +1,10 @@
+node_modules
+
+# Ignore everything in the public folder
+public/*
+
+# But do not ignore the public/assets folder
+!public/assets
+
+# Ensure that all contents of public/assets are not ignored
+!public/assets/*
